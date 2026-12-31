@@ -1,16 +1,61 @@
-# React + Vite
+# Bienvenid@ a TaskFlow API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TaskFlow WEB es una web conectada con TaskFlow API para la gestión de tareas. 
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 💻 Tecnologías utilizadas
 
-## React Compiler
+| Tecnología | Uso |
+|---|---|
+| React | Biblioteca para construir la interfaz de usuario |
+| JavaScript | Lenguaje del Frontend |
+| Vite | Herramienta de desarrollo y compilación |
+| Fetch API | Comunicación con el backend mediante HTTP |
+| Git | Gestión de versiones |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Funcionalidades
+| Funcionalidad | Uso | Estado |
+|---|---|---|
+| Dashboard | Visualiza el panel principal de tareas | DESARROLLADO |
+| Consultar tareas | Muestra todas las tareas disponibles | DESARROLLADO |
+| Crear tareas | Permite registrar nuevas tareas | DESARROLLADO |
+| Editar tareas | Permite modificar los datos de una tarea | DESARROLLADO |
+| Eliminar tareas | Permite eliminar tareas con confirmación | DESARROLLADO |
+| Cambiar estado | Permite modificar el estado de una tarea | DESARROLLADO |
+| Estadísticas básicas | Muestra el total de tareas, en curso y finalizadas | DESARROLLADO |
+| Actualización dinámica | Actualiza el listado sin recargar la página | DESARROLLADO |
+| Diseño responsive | Adaptación de la interfaz a diferentes pantallas | DESARROLLADO |
 
-## Expanding the ESLint configuration
+### Estados disponibles
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🟡 CREATED | Creada
+🟣 IN_PROGRESS | En curso
+🟠 PAUSED | En pausa
+🟢 COMPLETED | Finalizada
+
+## ⚙️ Instalación y ejecución
+#### 1. Clonar repositorio
+```bash
+git clone https://github.com/NGallardo14/taskflow-WEB.git
+```
+
+#### 2.Acceder al proyecto
+```bash
+cd taskflow-web
+```
+
+#### 3. Instalar dependencias
+```bash
+npm install
+```
+
+#### 4. Iniciar
+```bash
+npm run dev
+```
+> **ACCEDE EN:** http://127.0.0.1:5173
+
+## 👨‍💻 Autor
+
+### Nicolás
