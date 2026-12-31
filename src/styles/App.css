@@ -1,0 +1,260 @@
+:root {
+  --text: #94A3B8;
+  --text-h: #F8FAFC;
+  --bg: #0B1120;
+  --border: #1E293B;
+  --accent: #39FF14;
+}
+
+header{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+  align-items: center;
+}
+
+.sin-tareas {
+  column-span: all;
+  text-align: center;
+  color: var(--text);
+  padding: 40px 20px;
+  background-color: #111C2B;
+  border: 1px dashed rgba(57, 255, 20, 0.25);
+  border-radius: 15px;
+}
+
+.titulo{
+  font-size: 32px;
+  color: var(--accent);
+}
+
+.desc{
+  font-size: 16px;
+  color: var(--text);
+}
+
+.resumen {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tarjeta-resumen {
+  width: 100%;
+  max-width: 300px;
+  background-color: var(--border);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 15px;
+  border: 1px solid var(--accent);
+  margin: 0;
+}
+
+.numero{
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.desc-resumen{
+  color: var(--text);
+}
+
+.cabecera{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cabecera-tareas{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tarea{
+  display: inline-flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 20px;
+  break-inside: avoid;
+  background-color: #111C2B;
+  border-radius: 10px;
+  border: 1px solid #1E293B;
+  padding: 16px;
+  gap: 8px;
+}
+
+.tarea h4{
+  color: white;
+  font-weight: 600;
+  margin:0;
+}
+
+.tarea p{
+  color: #94A3B8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.parametros{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.estado {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 20px;
+  padding: 4px 12px;
+  align-self: flex-start;
+}
+
+.estado p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.estado.StatusCreated{
+  border: 1px solid #38BDF8;
+  color: #38BDF8;
+  background-color: rgba(56, 189, 248, 0.1);
+}
+
+.estado.StatusInProgress {
+  border: 1px solid #39FF14;
+  color: #39FF14;
+  background-color: rgba(57, 255, 20, 0.1);
+}
+
+.estado.StatusPaused {
+  border: 1px solid #FACC15;
+  color: #FACC15;
+  background-color: rgba(250, 204, 21, 0.1);
+}
+
+.estado.StatusCompleted {
+  border: 1px solid #94A3B8;
+  color: #94A3B8;
+  background-color: rgba(148, 163, 184, 0.1);
+}
+
+.fecha_limite{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tareas{
+  column-count: 3;
+  column-gap: 20px;
+}
+
+.modal{
+  position:fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.contenido-modal{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 500px;
+  padding: 25px;
+  background-color: #111C2B;
+  border: 1px solid #1E293B;
+  border-radius: 15px;
+}
+
+.contenido{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cabecera h2{
+  color: var(--text-h);
+}
+
+.cabecera h3{
+  color: var(--text-h);
+}
+
+.contenido input{
+  background-color: #0B1120;
+  border: 1px solid #1E293B;
+  color: #F8FAFC;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.contenido input:hover{
+  border: 1px solid #39FF14;
+}
+
+.contenido textarea{
+  background-color: #0B1120;
+  border: 1px solid #1E293B;
+  color: #F8FAFC;
+  border-radius: 10px;
+  padding: 10px;
+  resize: none;
+}
+
+.contenido textarea:hover{
+  border: 1px solid #39FF14;
+}
+
+.contenido input:focus,
+.contenido textarea:focus,
+.contenido select:focus{
+  outline: none;
+  border-color: #39FF14;
+  box-shadow: 0 0 5px rgba(57, 255, 20, 0.2);
+}
+
+.contenido select{
+  background-color: #0B1120;
+  border: 1px solid #1E293B;
+  color: #F8FAFC;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.contenido select:hover{
+  border: 1px solid #39FF14;
+}
+
+.botonera{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+@media screen and (min-width: 600px) and (max-width: 900px) {
+    .tareas {
+        column-count: 2;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .tareas {
+        column-count: 1;
+    }
+}
